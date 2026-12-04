@@ -1,0 +1,39 @@
+/* Luna window + dialog chrome */
+/* Luna-style chrome. Values follow the XP Luna theme; written from scratch. */
+.window.xpwin{box-sizing:border-box;padding:0 3px 3px;background:#0855dd;border:1px solid #0831d9;border-top:0;border-radius:8px 8px 0 0;box-shadow:inset 1px 0 #166aee,inset -1px 0 #003bda,inset 0 -1px #003bda;font:11px Tahoma,Verdana,sans-serif;color:#000}
+.window.xpwin.fullScreen{height:auto!important;border-radius:0}
+.xp-tb{box-sizing:content-box;display:flex;align-items:center;height:21px;margin:0 -3px;padding:3px 5px 3px 3px;border-top:1px solid #0831d9;border-left:1px solid #0831d9;border-right:1px solid #001ea0;border-radius:8px 7px 0 0;background:linear-gradient(#0997ff,#0053ee 8%,#0050ee 40%,#06f 88% 93%,#005bff 95%,#003dd7 96%,#003dd7);color:#fff;font:bold 13px "Trebuchet MS",Tahoma,sans-serif;text-shadow:1px 1px #0f1089;user-select:none}
+.xp-ti{width:16px;height:16px;margin:0 4px 0 3px}
+.xp-tt{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.xp-tc{display:flex}
+.xp-tc button{position:relative;width:21px;height:21px;margin-left:2px;padding:0;border:1px solid #fff;border-radius:3px;background:linear-gradient(135deg,#5b95f5,#1d56dc);cursor:pointer}
+.xp-tc button:hover{filter:brightness(1.12)}
+.xp-tc .xp-x{background:linear-gradient(135deg,#e8886a,#c0431a)}
+.xp-min:before{content:"";position:absolute;left:5px;bottom:4px;width:8px;height:3px;background:#fff}
+.xp-max:before{content:"";position:absolute;left:4px;top:4px;width:9px;height:9px;border:1px solid #fff;border-top-width:3px;box-sizing:border-box}
+.xp-x:before,.xp-x:after{content:"";position:absolute;left:4px;top:8px;width:11px;height:2px;background:#fff;transform:rotate(45deg)}
+.xp-x:after{transform:rotate(-45deg)}
+.xpbody{box-sizing:border-box;height:calc(100% - 28px);background:#ece9d8;overflow:hidden}
+#openprograms li.xptab a{width:auto;min-width:19px;max-width:130px;padding:0 8px 0 26px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;background:no-repeat 6px 50%/16px 16px;color:#fff;font-size:11px}
+.xpmodal{position:fixed;inset:0;z-index:9000;display:flex;align-items:center;justify-content:center;background:rgba(0,0,0,.12)}
+.xpdlg{min-width:300px;max-width:420px;box-sizing:border-box;padding:0 3px 3px;background:#0855dd;border:1px solid #0831d9;border-top:0;border-radius:8px 8px 0 0;font:11px Tahoma,Verdana,sans-serif;color:#000}
+.xpdb{display:flex;gap:14px;align-items:flex-start;margin:0 -3px 0;padding:18px 18px 14px;background:#ece9d8}
+.xpdi{width:32px;height:32px;flex:none}
+.xpdc{flex:1;align-self:center}
+.xpdc p{margin:0 0 8px;font-size:12px}
+.xpdc label{display:block;margin:6px 0}
+.xpdc input{display:block;width:100%;box-sizing:border-box;height:21px;margin-top:2px;padding:3px 4px;border:1px solid #7f9db9}
+.a-err{min-height:1em;color:#b00020}
+.xpdf{display:flex;justify-content:center;gap:8px;margin:0 -3px;padding:0 0 14px;background:#ece9d8}
+.xpbtn{box-sizing:border-box;min-width:75px;min-height:23px;padding:0 12px;background:linear-gradient(#fff,#ecebe5 86%,#d8d0c4);border:1px solid #003c74;border-radius:3px;font:11px Tahoma,sans-serif;color:#000;cursor:pointer}
+.xpbtn:hover{box-shadow:inset 0 0 0 2px #f8b636}
+.xpbtn.def{box-shadow:inset 0 0 0 2px #7aa4ee}
+.xpbody ::-webkit-scrollbar{width:17px;height:17px}
+.xpbody ::-webkit-scrollbar-track{background:#f3f1e8}
+.xpbody ::-webkit-scrollbar-thumb{background:linear-gradient(90deg,#c9d9fb,#8eaef0 50%,#c0d2f8);border:1px solid #fff;border-radius:3px;box-shadow:inset 0 0 0 1px #7a96df}
+.xpmenu{position:absolute;z-index:8000;min-width:110px;padding:2px;background:#fff;border:1px solid #aca899;box-shadow:2px 2px 3px rgba(0,0,0,.3);font:11px Tahoma,Verdana,sans-serif;color:#000}
+.xpmenu .mi{display:flex;align-items:center;padding:3px 10px 3px 4px;cursor:default}
+.xpmenu .mi b{width:18px;text-align:center}
+.xpmenu .mi:hover{background:#316ac5;color:#fff}
+.sp-modal .xpdlg{max-width:540px}
+.xpdc a{color:#00e;text-decoration:underline;cursor:pointer}
